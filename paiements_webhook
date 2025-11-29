@@ -1,0 +1,117 @@
+{
+  "paiements": [
+    {
+      "paiement_id": "PAY-2024-001",
+      "facture_id": "FAC-2024-001",
+      "client_id": "CLI001",
+      "montant_eur": 187.50,
+      "date_paiement": "2024-11-15",
+      "methode": "virement",
+      "reference_bancaire": "VIR-8834521"
+    },
+    {
+      "paiement_id": "PAY-2024-002",
+      "facture_id": "FAC-2024-003",
+      "client_id": "CLI002",
+      "montant_eur": 133.50,
+      "date_paiement": "2024-11-18",
+      "methode": "prelevement",
+      "reference_bancaire": "PREL-9912834"
+    },
+    {
+      "paiement_id": "PAY-2024-003",
+      "facture_id": "FAC-2024-005",
+      "client_id": "CLI003",
+      "montant_eur": 97.50,
+      "date_paiement": "2024-11-12",
+      "methode": "virement",
+      "reference_bancaire": "VIR-8834677"
+    },
+    {
+      "paiement_id": "PAY-2024-004",
+      "facture_id": "FAC-2024-007",
+      "client_id": "CLI004",
+      "montant_eur": 273.00,
+      "date_paiement": "2024-11-19",
+      "methode": "prelevement",
+      "reference_bancaire": "PREL-9913001"
+    },
+    {
+      "paiement_id": "PAY-2024-005",
+      "facture_id": "FAC-2024-009",
+      "client_id": "CLI005",
+      "montant_eur": 81.00,
+      "date_paiement": "2024-11-14",
+      "methode": "virement",
+      "reference_bancaire": "VIR-8835102"
+    },
+    {
+      "paiement_id": "PAY-2024-006",
+      "facture_id": "FAC-2024-011",
+      "client_id": "CLI006",
+      "montant_eur": 475.00,
+      "date_paiement": "2024-11-16",
+      "methode": "virement",
+      "reference_bancaire": "VIR-8835234"
+    },
+    {
+      "paiement_id": "PAY-2024-007",
+      "facture_id": "FAC-2024-013",
+      "client_id": "CLI007",
+      "montant_eur": 48.00,
+      "date_paiement": "2024-11-11",
+      "methode": "carte",
+      "reference_bancaire": "CB-7721093"
+    },
+    {
+      "paiement_id": "PAY-2024-008",
+      "facture_id": "FAC-2024-015",
+      "client_id": "CLI008",
+      "montant_eur": 1105.00,
+      "date_paiement": "2024-11-20",
+      "methode": "virement",
+      "reference_bancaire": "VIR-8835501"
+    },
+    {
+      "paiement_id": "PAY-2024-009",
+      "facture_id": "FAC-2024-017",
+      "client_id": "CLI009",
+      "montant_eur": 42.00,
+      "date_paiement": "2024-11-13",
+      "methode": "prelevement",
+      "reference_bancaire": "PREL-9913245"
+    },
+    {
+      "paiement_id": "PAY-2024-010",
+      "facture_id": "FAC-2024-019",
+      "client_id": "CLI010",
+      "montant_eur": 234.00,
+      "date_paiement": "2024-11-17",
+      "methode": "virement",
+      "reference_bancaire": "VIR-8835678"
+    },
+    {
+      "paiement_id": "PAY-2024-011",
+      "facture_id": "FAC-2024-021",
+      "client_id": "CLI011",
+      "montant_eur": 108.00,
+      "date_paiement": "2024-11-15",
+      "methode": "carte",
+      "reference_bancaire": "CB-7721201"
+    },
+    {
+      "paiement_id": "PAY-2024-012",
+      "facture_id": "FAC-2024-023",
+      "client_id": "CLI012",
+      "montant_eur": 675.00,
+      "date_paiement": "2024-11-19",
+      "methode": "prelevement",
+      "reference_bancaire": "PREL-9913402"
+    }
+  ],
+  "metadata": {
+    "source": "systeme_bancaire",
+    "date_extraction": "2024-12-01T08:00:00Z",
+    "periode": "octobre-novembre_2024"
+  }
+}
